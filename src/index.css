@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Design tokens — see spec.md section 5.2 */
+  --color-background: #0b0d10;
+  --color-surface: #12161c;
+  --color-card: #171c23;
+  --color-foreground: #f5f7fa;
+  --color-muted: #9ca3af;
+  --color-accent: #a3e635;
+  --color-line: #252b35;
+
+  --tracking-eyebrow: 0.2em;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background font-sans text-foreground antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: #a3e635;
+  color: #0b0d10;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Sticky-header offset for anchor navigation */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+/* Gentle section entrance effects (spec 5.5) */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal.reveal-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
