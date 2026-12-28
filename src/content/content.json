@@ -1,14 +1,14 @@
 {
   "profile": {
     "name": "Dmitriy Dymovskiy",
-    "title": "Versatile Full Stack Developer",
+    "title": "Full Stack Developer",
     "location": "Minsk, Belarus",
     "summary": "I build modern web applications across the frontend and backend, working with JavaScript, TypeScript, React, and Node.js.",
     "monogram": "DD",
     "cvUrl": "/cv/Dmitriy_Dymovskiy_CV.pdf",
     "cvFileName": "Dmitriy_Dymovskiy_CV.pdf",
-    "email": null,
-    "linkedinUrl": null,
+    "email": "dmovskidv@gmail.com",
+    "linkedinUrl": "https://www.linkedin.com/in/dmitry-dmovskiy/",
     "githubUrl": null,
     "photoUrl": null
   },
@@ -26,16 +26,16 @@
       },
       "hero": {
         "eyebrow": "HELLO, I'M",
-        "title": "Versatile Full Stack Developer",
+        "title": "Full Stack Developer",
         "description": "I build modern web applications across the frontend and backend, working with JavaScript, TypeScript, React, and Node.js.",
         "location": "Based in Minsk, Belarus",
-        "techLine": "React · Next.js · Node.js · TypeScript",
+        "techLine": "TypeScript · React · Next.js · Node.js",
         "primary": "Download CV",
         "secondary": "Get in touch"
       },
       "about": {
         "label": "ABOUT ME",
-        "heading": "Turning ideas into reliable web applications.",
+        "heading": "Turning ideas into reliable web applications",
         "paragraphs": [
           "I'm a Full Stack Developer with almost 7 years of experience in IT. I work across the frontend and backend, building and maintaining web applications with modern JavaScript and TypeScript technologies.",
           "My experience includes developing user-facing interfaces, backend services, APIs, and integrations. I enjoy understanding how the different parts of an application work together and choosing practical solutions that keep software maintainable and reliable.",
@@ -44,24 +44,24 @@
       },
       "skills": {
         "label": "TECHNICAL SKILLS",
-        "heading": "Technologies I work with.",
+        "heading": "Technologies I work with",
         "intro": "A selection of technologies and tools from my professional development experience."
       },
       "experience": {
         "label": "EXPERIENCE",
-        "heading": "Professional experience.",
-        "intro": "My professional experience is focused on designing, developing, and maintaining web applications.",
+        "heading": "Professional experience",
+        "intro": "My professional experience is focused on designing, developing, and maintaining web applications",
         "present": "Present"
       },
       "projects": {
         "label": "SELECTED WORK",
-        "heading": "A closer look at my work.",
-        "intro": "Examples of application domains and engineering challenges I've worked with. Project descriptions and technologies will be published only where they can be shared publicly.",
+        "heading": "A closer look at my work",
+        "intro": "Examples of application domains and engineering challenges I've worked with. Project descriptions and technologies will be published only where they can be shared publicly",
         "stackLabel": "Technologies"
       },
       "contact": {
         "label": "CONTACT",
-        "heading": "Let's get in touch.",
+        "heading": "Let's get in touch",
         "body": "Have a project, an opportunity, or just want to connect? Feel free to reach out.",
         "emailLabel": "Send me an email",
         "linkedinLabel": "LinkedIn",
@@ -71,7 +71,7 @@
       "footer": {
         "text": "Designed and built by Dmitriy Dymovskiy.",
         "backToTop": "Back to top",
-        "role": "Versatile Full Stack Developer",
+        "role": "Full Stack Developer",
         "linkedin": "Dmitriy Dymovskiy on LinkedIn",
         "github": "Dmitriy Dymovskiy on GitHub"
       }
@@ -89,16 +89,16 @@
       },
       "hero": {
         "eyebrow": "ПРИВЕТ, Я",
-        "title": "Универсальный Full Stack Developer",
+        "title": "Full Stack Developer",
         "description": "Разрабатываю современные веб-приложения на стороне frontend и backend, используя JavaScript, TypeScript, React и Node.js.",
         "location": "Минск, Беларусь",
-        "techLine": "React · Next.js · Node.js · TypeScript",
+        "techLine": "TypeScript · React · Next.js · Node.js",
         "primary": "Скачать CV",
         "secondary": "Связаться со мной"
       },
       "about": {
         "label": "ОБО МНЕ",
-        "heading": "Превращаю идеи в надёжные веб-приложения.",
+        "heading": "Превращаю идеи в надёжные веб-приложения",
         "paragraphs": [
           "Я Full Stack Developer с опытом работы в IT почти 7 лет. Работаю как с frontend, так и с backend, разрабатываю и поддерживаю веб-приложения с использованием современных технологий JavaScript и TypeScript.",
           "Мой опыт включает разработку пользовательских интерфейсов, backend-сервисов, API и интеграций. Мне интересно понимать, как взаимодействуют разные части приложения, и находить практичные решения, которые делают программное обеспечение надёжным и удобным для дальнейшей поддержки.",
@@ -107,24 +107,24 @@
       },
       "skills": {
         "label": "ТЕХНИЧЕСКИЕ НАВЫКИ",
-        "heading": "Технологии, с которыми я работаю.",
+        "heading": "Технологии, с которыми я работаю",
         "intro": "Основные технологии и инструменты из моего профессионального опыта разработки."
       },
       "experience": {
         "label": "ОПЫТ",
-        "heading": "Профессиональный опыт.",
+        "heading": "Профессиональный опыт",
         "intro": "Мой профессиональный опыт связан с разработкой, развитием и поддержкой веб-приложений.",
         "present": "Настоящее время"
       },
       "projects": {
         "label": "ИЗБРАННЫЕ РАБОТЫ",
-        "heading": "Примеры моей работы.",
+        "heading": "Примеры моей работы",
         "intro": "Примеры направлений разработки и технических задач, с которыми я работал. Подробности проектов публикуются только в том объёме, который можно раскрывать публично.",
         "stackLabel": "Технологии"
       },
       "contact": {
         "label": "КОНТАКТЫ",
-        "heading": "Давайте познакомимся.",
+        "heading": "Давайте познакомимся",
         "body": "Если у вас есть интересный проект, предложение о сотрудничестве или вы просто хотите связаться со мной — буду рад общению.",
         "emailLabel": "Написать мне",
         "linkedinLabel": "LinkedIn",
@@ -132,9 +132,9 @@
         "noLinksNote": "Контактные данные появятся здесь после публикации."
       },
       "footer": {
-        "text": "Разработано Дмитрием Дымовским.",
+        "text": "Разработано Дмитрием Дмовским.",
         "backToTop": "Наверх",
-        "role": "Универсальный Full Stack Developer",
+        "role": "Full Stack Developer",
         "linkedin": "Дмитрий Дымовский в LinkedIn",
         "github": "Дмитрий Дымовский на GitHub"
       }

@@ -26,14 +26,24 @@ export function ContactSection() {
 
           {hasAnyAction ? (
             <div className="mt-3 flex flex-wrap items-center justify-center gap-3">
-              {hasEmail ? (
-                <ActionLink variant="primary" href={`mailto:${profile.email}`}>
+              {profile.email ? (
+                <ActionLink
+                  variant="primary"
+                  href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}`}
+                  external
+                  className="min-w-44"
+                >
                   <Mail className="h-4 w-4" aria-hidden="true" />
                   {t.contact.emailLabel}
                 </ActionLink>
               ) : null}
               {profile.linkedinUrl ? (
-                <ActionLink variant="secondary" href={profile.linkedinUrl} external>
+                <ActionLink
+                  variant="secondary"
+                  href={profile.linkedinUrl}
+                  external
+                  className="min-w-44"
+                >
                   <LinkedInIcon className="h-4 w-4" />
                   {t.contact.linkedinLabel}
                 </ActionLink>

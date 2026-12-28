@@ -1,7 +1,6 @@
 import { useLanguage } from "../../i18n/LanguageContext";
 import { Reveal } from "../ui/Reveal";
 
-/** About Me — spec 3.3 / 4.1. */
 export function AboutSection() {
   const { t } = useLanguage();
 
