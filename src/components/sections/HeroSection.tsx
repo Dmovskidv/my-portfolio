@@ -44,15 +44,20 @@ export function HeroSection() {
         </Reveal>
 
         <Reveal delay={150} className="hidden md:block">
-          <div
-            aria-hidden="true"
-            className="relative flex h-64 w-64 items-center justify-center rounded-2xl border border-line bg-surface lg:h-72 lg:w-72"
-          >
-            <span className="absolute top-6 right-6 h-2 w-2 rounded-full bg-accent" />
-            <span className="select-none text-7xl font-bold tracking-tight text-foreground lg:text-8xl">
-              {profile.monogram}
-            </span>
-            <span className="absolute bottom-6 left-6 h-8 w-8 rounded-md border border-line" />
+          <div className="relative flex h-64 w-64 items-center justify-center rounded-2xl border border-line bg-surface lg:h-72 lg:w-72">
+            <span className="absolute top-6 right-6 z-10 h-2 w-2 rounded-full bg-accent" />
+            {profile.photoUrl ? (
+              <img
+                src={profile.photoUrl}
+                alt={profile.name}
+                className="h-full w-full rounded-2xl object-cover"
+                loading="eager"
+              />
+            ) : (
+              <span className="select-none text-7xl font-bold tracking-tight text-foreground lg:text-8xl">
+                {profile.monogram}
+              </span>
+            )}
           </div>
         </Reveal>
       </div>
