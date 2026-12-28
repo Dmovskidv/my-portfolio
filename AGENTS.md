@@ -29,7 +29,7 @@ Product spec: `spec.md` (gitignored — exists locally only, don't rely on it be
 ## Gotchas
 
 - Entrypoint: `src/main.tsx` → `App.tsx` → sections in `src/components/sections/`, shared UI in `src/components/ui/`.
-- `public/cv/Dmitriy_Dymovskiy_CV.pdf` is a **placeholder** — when replacing with the real CV, keep the exact filename/URL.
+- `public/cv/Dmitriy_Dmovskiy_CV.pdf` is a **placeholder** — when replacing with the real CV, keep the exact filename/URL.
 - SEO metadata is in `index.html`; `og:url`/`canonical`, `public/robots.txt` and `public/sitemap.xml` hold **TODO placeholders** for a not-yet-known production domain — don't "fix" them with fake URLs.
 - Deployed on Vercel (SPA rewrite in `vercel.json`); no env vars required. An `.env.local` exists locally (gitignored) — never read or commit it.
 - Runtime deps are intentionally minimal (react, react-dom, lucide-react, Inter font) — don't add dependencies without need.

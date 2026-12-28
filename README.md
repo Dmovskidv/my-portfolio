@@ -1,4 +1,4 @@
-# Personal Portfolio — Dmitriy Dymovskiy
+# Personal Portfolio — Dmitriy Dmovskiy
 
 Single-page bilingual (EN/RU) developer portfolio built with **React 19 + Vite 8 + TypeScript + Tailwind CSS 4**.
 The product specification lives in [`spec.md`](./spec.md).
@@ -31,7 +31,7 @@ Technology, company and product names are intentionally not translated.
 ## Replacing the CV (most important maintenance task)
 
 1. Take the final CV PDF.
-2. Replace `public/cv/Dmitriy_Dymovskiy_CV.pdf` with the new file — **keep the same filename and URL**.
+2. Replace `public/cv/Dmitriy_Dmovskiy_CV.pdf` with the new file — **keep the same filename and URL**.
 3. Test locally: `npm run build && npm run preview`, open the site and download the CV.
 4. Commit and deploy; the public download URL never changes.
 

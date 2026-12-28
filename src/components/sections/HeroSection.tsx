@@ -43,8 +43,8 @@ export function HeroSection() {
           </div>
         </Reveal>
 
-        <Reveal delay={150} className="hidden md:block">
-          <div className="relative flex h-64 w-64 items-center justify-center rounded-2xl border border-line bg-surface lg:h-72 lg:w-72">
+        <Reveal delay={150} className="order-first md:order-none">
+          <div className="relative mx-auto flex h-56 w-56 items-center justify-center rounded-2xl border border-line bg-surface md:mx-0 md:h-64 md:w-64 lg:h-72 lg:w-72">
             <span className="absolute top-6 right-6 z-10 h-2 w-2 rounded-full bg-accent" />
             {profile.photoUrl ? (
               <img

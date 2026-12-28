@@ -1,12 +1,12 @@
 {
   "profile": {
-    "name": "Dmitriy Dymovskiy",
+    "name": "Dmitriy Dmovskiy",
     "title": "Full Stack Developer",
     "location": "Minsk, Belarus",
     "summary": "I build modern web applications across the frontend and backend, working with JavaScript, TypeScript, React, and Node.js.",
     "monogram": "DD",
-    "cvUrl": "/cv/Dmitriy_Dymovskiy_CV.pdf",
-    "cvFileName": "Dmitriy_Dymovskiy_CV.pdf",
+    "cvUrl": "/cv/Dmitriy_Dmovskiy_CV.pdf",
+    "cvFileName": "Dmitriy_Dmovskiy_CV.pdf",
     "email": "dmovskidv@gmail.com",
     "linkedinUrl": "https://www.linkedin.com/in/dmitry-dmovskiy/",
     "githubUrl": null,
@@ -69,11 +69,11 @@
         "noLinksNote": "Contact details will appear here once published."
       },
       "footer": {
-        "text": "Designed and built by Dmitriy Dymovskiy.",
+        "text": "Designed and built by Dmitriy Dmovskiy.",
         "backToTop": "Back to top",
         "role": "Full Stack Developer",
-        "linkedin": "Dmitriy Dymovskiy on LinkedIn",
-        "github": "Dmitriy Dymovskiy on GitHub"
+        "linkedin": "Dmitriy Dmovskiy on LinkedIn",
+        "github": "Dmitriy Dmovskiy on GitHub"
       }
     },
     "ru": {

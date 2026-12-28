@@ -1,5 +1,5 @@
 import { ArrowUp } from "lucide-react";
-import { GitHubIcon, LinkedInIcon } from "../ui/BrandIcons";
+import { GitHubIcon } from "../ui/BrandIcons";
 import { useLanguage } from "../../i18n/LanguageContext";
 import { profile } from "../../content";
 
@@ -17,17 +17,6 @@ export function Footer() {
         </div>
 
         <div className="flex items-center gap-3">
-          {profile.linkedinUrl ? (
-            <a
-              href={profile.linkedinUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={t.footer.linkedin}
-              className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-line text-muted transition-colors duration-200 hover:border-accent hover:text-accent"
-            >
-              <LinkedInIcon className="h-4 w-4" />
-            </a>
-          ) : null}
           {profile.githubUrl ? (
             <a
               href={profile.githubUrl}

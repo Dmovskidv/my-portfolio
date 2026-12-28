@@ -31,7 +31,7 @@ export function ContactSection() {
                   variant="primary"
                   href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}`}
                   external
-                  className="min-w-44"
+                  className="w-48"
                 >
                   <Mail className="h-4 w-4" aria-hidden="true" />
                   {t.contact.emailLabel}
@@ -42,7 +42,7 @@ export function ContactSection() {
                   variant="secondary"
                   href={profile.linkedinUrl}
                   external
-                  className="min-w-44"
+                  className="w-48"
                 >
                   <LinkedInIcon className="h-4 w-4" />
                   {t.contact.linkedinLabel}

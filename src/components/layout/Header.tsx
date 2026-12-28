@@ -91,17 +91,6 @@ export function Header() {
                 </a>
               </li>
             ))}
-            <li className="mt-2 border-t border-line pt-3">
-              <a
-                href={profile.cvUrl}
-                download={profile.cvFileName}
-                onClick={() => setMenuOpen(false)}
-                className="flex items-center justify-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-medium text-background transition-colors duration-200 hover:bg-lime-300"
-              >
-                <Download className="h-4 w-4" aria-hidden="true" />
-                {t.nav.downloadCv}
-              </a>
-            </li>
           </ul>
         </nav>
       ) : null}
