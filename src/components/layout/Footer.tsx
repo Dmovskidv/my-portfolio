@@ -1,9 +1,8 @@
 import { ArrowUp } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "../ui/BrandIcons";
 import { useLanguage } from "../../i18n/LanguageContext";
-import { profile } from "../../content/profile";
+import { profile } from "../../content";
 
-/** Footer — name, role label, dynamic year, configured social links, back to top. */
 export function Footer() {
   const { t } = useLanguage();
   const year = new Date().getFullYear();

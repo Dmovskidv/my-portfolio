@@ -1,14 +1,10 @@
 import { Mail } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "../ui/BrandIcons";
 import { useLanguage } from "../../i18n/LanguageContext";
-import { profile } from "../../content/profile";
+import { profile } from "../../content";
 import { ActionLink } from "../ui/ActionLink";
 import { Reveal } from "../ui/Reveal";
 
-/**
- * Contact — direct links only when real URLs/addresses are configured (spec 3.7).
- * Optional links are never rendered as fake placeholders.
- */
 export function ContactSection() {
   const { t } = useLanguage();
 

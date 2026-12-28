@@ -1,15 +1,10 @@
 import { ArrowUpRight } from "lucide-react";
 import { useLanguage } from "../../i18n/LanguageContext";
-import { projects } from "../../content/projects";
+import { projects } from "../../content";
 import { SectionHeading } from "../ui/SectionHeading";
 import { Chip } from "../ui/Chip";
 import { Reveal } from "../ui/Reveal";
 
-/**
- * Selected projects — restrained responsive grid (spec 3.6).
- * Cards render only when `enabled` is true and content is verified;
- * a public link renders only when the owner supplied a real URL.
- */
 export function ProjectsSection() {
   const { t, lang } = useLanguage();
   const visibleProjects = projects.filter((project) => project.enabled);

@@ -1,12 +1,11 @@
 import { useEffect, useState } from "react";
 import { Download, Menu, X } from "lucide-react";
 import { useLanguage } from "../../i18n/LanguageContext";
-import { profile, monogram } from "../../content/profile";
+import { profile } from "../../content";
 import { LanguageSwitcher } from "../ui/LanguageSwitcher";
 
 const sectionIds = ["about", "skills", "experience", "projects", "contact"] as const;
 
-/** Sticky header — spec 3.1: text logo, anchor nav, EN/RU switcher, Download CV. */
 export function Header() {
   const { t } = useLanguage();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -34,7 +33,7 @@ export function Header() {
           aria-label={`${profile.name} — home`}
         >
           <span className="flex h-8 w-8 items-center justify-center rounded-md bg-accent text-sm font-bold text-background">
-            {monogram}
+            {profile.monogram}
           </span>
           <span className="hidden text-sm font-semibold text-foreground sm:block">{profile.name}</span>
         </a>
@@ -55,7 +54,7 @@ export function Header() {
           <LanguageSwitcher />
           <a
             href={profile.cvUrl}
-            download="Dmitriy_Dymovskiy_CV.pdf"
+            download={profile.cvFileName}
             className="hidden items-center gap-2 rounded-lg bg-accent px-4 py-2 text-sm font-medium text-background transition-colors duration-200 hover:bg-lime-300 sm:inline-flex"
           >
             <Download className="h-4 w-4" aria-hidden="true" />
@@ -74,7 +73,6 @@ export function Header() {
         </div>
       </div>
 
-      {/* Mobile navigation menu — closes after a link is selected (spec 6.3). */}
       {menuOpen ? (
         <nav
           id="mobile-menu"
@@ -96,7 +94,7 @@ export function Header() {
             <li className="mt-2 border-t border-line pt-3">
               <a
                 href={profile.cvUrl}
-                download="Dmitriy_Dymovskiy_CV.pdf"
+                download={profile.cvFileName}
                 onClick={() => setMenuOpen(false)}
                 className="flex items-center justify-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-medium text-background transition-colors duration-200 hover:bg-lime-300"
               >

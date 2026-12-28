@@ -1,23 +1,18 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import type { ReactNode } from "react";
-import type { Language } from "../types";
-import { en } from "./en";
-import { ru } from "./ru";
-import type { Translation } from "./en";
+import type { Language, Translation } from "../types";
+import { siteContent } from "../content";
 
 const STORAGE_KEY = "portfolio:lang";
 
-const translations: Record<Language, Translation> = { en, ru };
+const translations: Record<Language, Translation> = siteContent.ui;
 
 interface LanguageContextValue {
   lang: Language;
   setLang: (lang: Language) => void;
-  /** Current translation dictionary. */
   t: Translation;
 }
 
-// Not a component export concern: the context object is intentionally exported
-// alongside the provider for consumer hooks in this small app.
 export const LanguageContext = createContext<LanguageContextValue | null>(null);
 
 function getInitialLanguage(): Language {
@@ -33,12 +28,10 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
 
   useEffect(() => {
-    // Keep document language metadata in sync (spec 6.2).
     document.documentElement.lang = lang;
     try {
       window.localStorage.setItem(STORAGE_KEY, lang);
     } catch {
-      // Persistence is best-effort; private-mode storage errors are ignored.
     }
   }, [lang]);
 
@@ -52,9 +45,6 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;
 }
 
-// The hook intentionally lives beside the provider in this small single-page app;
-// the eslint react-refresh rule about mixed exports is acknowledged, not suppressed.
-/** Access the current language and translation dictionary. */
 export function useLanguage(): LanguageContextValue {
   const context = useContext(LanguageContext);
   if (!context) {

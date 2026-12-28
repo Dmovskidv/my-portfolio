@@ -3,11 +3,13 @@ export interface Profile {
   title: string;
   location: string;
   summary: string;
-  email?: string;
-  linkedinUrl?: string;
-  githubUrl?: string;
+  monogram: string;
   cvUrl: string;
-  photoUrl?: string;
+  cvFileName: string;
+  email?: string | null;
+  linkedinUrl?: string | null;
+  githubUrl?: string | null;
+  photoUrl?: string | null;
 }
 
 export type Language = "en" | "ru";
@@ -32,8 +34,74 @@ export interface Project {
   title: Bilingual;
   summary: Bilingual;
   technologies: string[];
-  /** Public link — only set when the URL is supplied by the owner and safe to share. */
-  url?: string;
-  /** When false, the project card is not rendered. */
+  url?: string | null;
   enabled: boolean;
+}
+
+export interface Translation {
+  nav: {
+    about: string;
+    skills: string;
+    experience: string;
+    projects: string;
+    contact: string;
+    downloadCv: string;
+    openMenu: string;
+    closeMenu: string;
+  };
+  hero: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    location: string;
+    techLine: string;
+    primary: string;
+    secondary: string;
+  };
+  about: {
+    label: string;
+    heading: string;
+    paragraphs: string[];
+  };
+  skills: {
+    label: string;
+    heading: string;
+    intro: string;
+  };
+  experience: {
+    label: string;
+    heading: string;
+    intro: string;
+    present: string;
+  };
+  projects: {
+    label: string;
+    heading: string;
+    intro: string;
+    stackLabel: string;
+  };
+  contact: {
+    label: string;
+    heading: string;
+    body: string;
+    emailLabel: string;
+    linkedinLabel: string;
+    githubLabel: string;
+    noLinksNote: string;
+  };
+  footer: {
+    text: string;
+    backToTop: string;
+    role: string;
+    linkedin: string;
+    github: string;
+  };
+}
+
+export interface SiteContent {
+  profile: Profile;
+  ui: Record<Language, Translation>;
+  skills: SkillCategory[];
+  experience: ExperienceEntry[];
+  projects: Project[];
 }

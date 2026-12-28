@@ -1,9 +1,8 @@
 import { useLanguage } from "../../i18n/LanguageContext";
-import { experience } from "../../content/experience";
+import { experience } from "../../content";
 import { SectionHeading } from "../ui/SectionHeading";
 import { Reveal } from "../ui/Reveal";
 
-/** Work experience — clean vertical timeline (spec 3.5). IT experience only. */
 export function ExperienceSection() {
   const { t, lang } = useLanguage();
 

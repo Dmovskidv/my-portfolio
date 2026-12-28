@@ -1,0 +1,228 @@
+{
+  "profile": {
+    "name": "Dmitriy Dymovskiy",
+    "title": "Versatile Full Stack Developer",
+    "location": "Minsk, Belarus",
+    "summary": "I build modern web applications across the frontend and backend, working with JavaScript, TypeScript, React, and Node.js.",
+    "monogram": "DD",
+    "cvUrl": "/cv/Dmitriy_Dymovskiy_CV.pdf",
+    "cvFileName": "Dmitriy_Dymovskiy_CV.pdf",
+    "email": null,
+    "linkedinUrl": null,
+    "githubUrl": null,
+    "photoUrl": null
+  },
+  "ui": {
+    "en": {
+      "nav": {
+        "about": "About",
+        "skills": "Skills",
+        "experience": "Experience",
+        "projects": "Projects",
+        "contact": "Contact",
+        "downloadCv": "Download CV",
+        "openMenu": "Open navigation menu",
+        "closeMenu": "Close navigation menu"
+      },
+      "hero": {
+        "eyebrow": "HELLO, I'M",
+        "title": "Versatile Full Stack Developer",
+        "description": "I build modern web applications across the frontend and backend, working with JavaScript, TypeScript, React, and Node.js.",
+        "location": "Based in Minsk, Belarus",
+        "techLine": "React · Next.js · Node.js · TypeScript",
+        "primary": "Download CV",
+        "secondary": "Get in touch"
+      },
+      "about": {
+        "label": "ABOUT ME",
+        "heading": "Turning ideas into reliable web applications.",
+        "paragraphs": [
+          "I'm a Full Stack Developer with almost 7 years of experience in IT. I work across the frontend and backend, building and maintaining web applications with modern JavaScript and TypeScript technologies.",
+          "My experience includes developing user-facing interfaces, backend services, APIs, and integrations. I enjoy understanding how the different parts of an application work together and choosing practical solutions that keep software maintainable and reliable.",
+          "I value clean code, thoughtful architecture, collaboration, and continuous learning."
+        ]
+      },
+      "skills": {
+        "label": "TECHNICAL SKILLS",
+        "heading": "Technologies I work with.",
+        "intro": "A selection of technologies and tools from my professional development experience."
+      },
+      "experience": {
+        "label": "EXPERIENCE",
+        "heading": "Professional experience.",
+        "intro": "My professional experience is focused on designing, developing, and maintaining web applications.",
+        "present": "Present"
+      },
+      "projects": {
+        "label": "SELECTED WORK",
+        "heading": "A closer look at my work.",
+        "intro": "Examples of application domains and engineering challenges I've worked with. Project descriptions and technologies will be published only where they can be shared publicly.",
+        "stackLabel": "Technologies"
+      },
+      "contact": {
+        "label": "CONTACT",
+        "heading": "Let's get in touch.",
+        "body": "Have a project, an opportunity, or just want to connect? Feel free to reach out.",
+        "emailLabel": "Send me an email",
+        "linkedinLabel": "LinkedIn",
+        "githubLabel": "GitHub",
+        "noLinksNote": "Contact details will appear here once published."
+      },
+      "footer": {
+        "text": "Designed and built by Dmitriy Dymovskiy.",
+        "backToTop": "Back to top",
+        "role": "Versatile Full Stack Developer",
+        "linkedin": "Dmitriy Dymovskiy on LinkedIn",
+        "github": "Dmitriy Dymovskiy on GitHub"
+      }
+    },
+    "ru": {
+      "nav": {
+        "about": "Обо мне",
+        "skills": "Навыки",
+        "experience": "Опыт",
+        "projects": "Проекты",
+        "contact": "Контакты",
+        "downloadCv": "Скачать CV",
+        "openMenu": "Открыть меню навигации",
+        "closeMenu": "Закрыть меню навигации"
+      },
+      "hero": {
+        "eyebrow": "ПРИВЕТ, Я",
+        "title": "Универсальный Full Stack Developer",
+        "description": "Разрабатываю современные веб-приложения на стороне frontend и backend, используя JavaScript, TypeScript, React и Node.js.",
+        "location": "Минск, Беларусь",
+        "techLine": "React · Next.js · Node.js · TypeScript",
+        "primary": "Скачать CV",
+        "secondary": "Связаться со мной"
+      },
+      "about": {
+        "label": "ОБО МНЕ",
+        "heading": "Превращаю идеи в надёжные веб-приложения.",
+        "paragraphs": [
+          "Я Full Stack Developer с опытом работы в IT почти 7 лет. Работаю как с frontend, так и с backend, разрабатываю и поддерживаю веб-приложения с использованием современных технологий JavaScript и TypeScript.",
+          "Мой опыт включает разработку пользовательских интерфейсов, backend-сервисов, API и интеграций. Мне интересно понимать, как взаимодействуют разные части приложения, и находить практичные решения, которые делают программное обеспечение надёжным и удобным для дальнейшей поддержки.",
+          "В своей работе я ценю чистый код, продуманную архитектуру, командное взаимодействие и постоянное развитие."
+        ]
+      },
+      "skills": {
+        "label": "ТЕХНИЧЕСКИЕ НАВЫКИ",
+        "heading": "Технологии, с которыми я работаю.",
+        "intro": "Основные технологии и инструменты из моего профессионального опыта разработки."
+      },
+      "experience": {
+        "label": "ОПЫТ",
+        "heading": "Профессиональный опыт.",
+        "intro": "Мой профессиональный опыт связан с разработкой, развитием и поддержкой веб-приложений.",
+        "present": "Настоящее время"
+      },
+      "projects": {
+        "label": "ИЗБРАННЫЕ РАБОТЫ",
+        "heading": "Примеры моей работы.",
+        "intro": "Примеры направлений разработки и технических задач, с которыми я работал. Подробности проектов публикуются только в том объёме, который можно раскрывать публично.",
+        "stackLabel": "Технологии"
+      },
+      "contact": {
+        "label": "КОНТАКТЫ",
+        "heading": "Давайте познакомимся.",
+        "body": "Если у вас есть интересный проект, предложение о сотрудничестве или вы просто хотите связаться со мной — буду рад общению.",
+        "emailLabel": "Написать мне",
+        "linkedinLabel": "LinkedIn",
+        "githubLabel": "GitHub",
+        "noLinksNote": "Контактные данные появятся здесь после публикации."
+      },
+      "footer": {
+        "text": "Разработано Дмитрием Дымовским.",
+        "backToTop": "Наверх",
+        "role": "Универсальный Full Stack Developer",
+        "linkedin": "Дмитрий Дымовский в LinkedIn",
+        "github": "Дмитрий Дымовский на GitHub"
+      }
+    }
+  },
+  "skills": [
+    {
+      "id": "frontend",
+      "label": { "en": "Frontend", "ru": "Frontend" },
+      "items": ["React", "Next.js", "Angular", "Svelte"]
+    },
+    {
+      "id": "backend",
+      "label": { "en": "Backend", "ru": "Backend" },
+      "items": ["Node.js", "Express.js", "NestJS"]
+    },
+    {
+      "id": "languages",
+      "label": { "en": "Programming Languages", "ru": "Языки программирования" },
+      "items": ["JavaScript", "TypeScript"]
+    },
+    {
+      "id": "databases",
+      "label": { "en": "Databases", "ru": "Базы данных" },
+      "items": ["MongoDB", "PostgreSQL", "MySQL"]
+    },
+    {
+      "id": "caching-messaging",
+      "label": { "en": "Caching & Messaging", "ru": "Кэширование и обмен сообщениями" },
+      "items": ["Redis", "RabbitMQ"]
+    },
+    {
+      "id": "tools",
+      "label": { "en": "Tools & Practices", "ru": "Инструменты и практики" },
+      "items": ["Git", "Docker", "REST APIs", "WebSockets", "Socket.IO"]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Scand",
+      "position": { "en": "Full Stack Developer", "ru": "Full Stack Developer" },
+      "period": { "en": "2018 — 2026", "ru": "2018 — 2026" },
+      "description": {
+        "en": "Worked on web application development across frontend and backend, using JavaScript ecosystem technologies.",
+        "ru": "Разработка веб-приложений на frontend и backend с использованием технологий JavaScript-экосистемы."
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "invoice-automation",
+      "enabled": true,
+      "title": { "en": "Invoice Automation Platform", "ru": "Платформа автоматизации счетов" },
+      "summary": {
+        "en": "Development of application functionality for invoice-related workflows, including backend services and asynchronous processing.",
+        "ru": "Разработка функциональности для автоматизации процессов обработки счетов, включая backend-сервисы и асинхронную обработку задач."
+      },
+      "technologies": ["Node.js", "Express", "JavaScript", "MySQL", "Sequelize", "RabbitMQ", "Docker"]
+    },
+    {
+      "id": "trading-interface",
+      "enabled": true,
+      "title": { "en": "Trading Interface", "ru": "Торговый интерфейс" },
+      "summary": {
+        "en": "Frontend development for a web-based trading application, focused on interactive user workflows and data-driven interfaces.",
+        "ru": "Разработка frontend-части веб-приложения для работы с торговыми сценариями и интерактивными данными."
+      },
+      "technologies": ["React", "Next.js"]
+    },
+    {
+      "id": "ai-crm",
+      "enabled": true,
+      "title": { "en": "AI-powered CRM Features", "ru": "AI-функциональность для CRM" },
+      "summary": {
+        "en": "Development of CRM functionality involving AI-related interactions and communication interfaces.",
+        "ru": "Разработка функциональности CRM, связанной с AI-взаимодействиями и интерфейсами коммуникации."
+      },
+      "technologies": ["Node.js", "React", "APIs"]
+    },
+    {
+      "id": "admin-gaming-platforms",
+      "enabled": true,
+      "title": { "en": "Administration & Gaming Platforms", "ru": "Административные и игровые платформы" },
+      "summary": {
+        "en": "Development and maintenance of backend services and administration/client interfaces for a gaming platform.",
+        "ru": "Разработка и поддержка backend-сервисов, административных интерфейсов и клиентских приложений."
+      },
+      "technologies": ["Node.js", "Express", "MongoDB", "Redis", "Angular", "Svelte"]
+    }
+  ]
+}

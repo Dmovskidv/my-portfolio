@@ -1,7 +1,7 @@
 import { Code2, Database, MonitorSmartphone, Radio, Server, Wrench } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { useLanguage } from "../../i18n/LanguageContext";
-import { skillCategories } from "../../content/skills";
+import { skillCategories } from "../../content";
 import { SectionHeading } from "../ui/SectionHeading";
 import { Chip } from "../ui/Chip";
 import { Reveal } from "../ui/Reveal";
@@ -15,7 +15,6 @@ const categoryIcons: Record<string, LucideIcon> = {
   tools: Wrench,
 };
 
-/** Technical skills — grouped chips, no skill-level meters (spec 3.4). */
 export function SkillsSection() {
   const { t, lang } = useLanguage();
 
